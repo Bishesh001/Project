@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bishesh Chapagain - Frontend Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>BC</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">
+                <span class="dark-icon">🌙</span>
+                <span class="light-icon">☀️</span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="gradient-text">Bishesh Chapagain</span></h1>
+                <h2>I'm a <span id="typing-text"></span></h2>
+                <p>A passionate BSCS student and aspiring developer crafting exceptional digital experiences. Currently exploring the frontiers of frontend development and AI/ML technologies.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Contact Me</a>
+                    <a href="https://docs.google.com/document/d/1mjXPh9Fn8GTu43zG74wjOxcW-lW-bW9-/edit?usp=sharing&ouid=102202432710945030476&rtpof=true&sd=true" target="_blank" class="btn btn-secondary">Resume</a>
+                </div>
+                <div class="clocks-container">
+                    <div class="clock-card" id="nepal-clock">
+                        <h4>Nepal Time (NPT)</h4>
+                        <div class="clock-time" id="nepal-time">00:00:00</div>
+                        <div class="clock-date" id="nepal-date">--</div>
+                    </div>
+                    <div class="clock-card" id="local-clock">
+                        <h4>Your Local Time</h4>
+                        <div class="clock-time" id="local-time">00:00:00</div>
+                        <div class="clock-date" id="local-date">--</div>
+                    </div>
+                </div>
+            </div>
+<div class="hero-image">
+                <div class="profile-image">
+                    <img src="profile.jpg.jpeg" alt="Bishesh Chapagain" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>I'm a dedicated BSCS student with a strong passion for web development and emerging technologies. Currently honing my skills in modern frontend frameworks and diving deep into AI/ML concepts. I believe in continuous learning and creating intuitive, beautiful user experiences.</p>
+                <p>From pixel-perfect UI designs to efficient, scalable code, I strive for excellence in every project. My journey in development has taught me the importance of clean code, user-centric design, and staying ahead of technological trends.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <h3>Bachelor of Science in Computer Science (BScs)</h3>
+                    <p>King's College, Kathmandu</p>
+                    <p class="duration">2024 - Present</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>E-Commerce Dashboard</h3>
+                    <p>A responsive admin dashboard for e-commerce platforms featuring sales analytics, inventory management, and real-time order tracking.</p>
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Chart.js</span>
+                    </div>
+                    
+                </div>
+                <div class="project-card">
+                    <h3>Weather App</h3>
+                    <p>Modern weather application with real-time forecasts, location-based weather data, and beautiful animated UI components.</p>
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>OpenWeather API</span>
+                    </div>
+                    
+                </div>
+                <div class="project-card">
+                    <h3>Task Management App</h3>
+                    <p>Full-featured task manager with drag & drop functionality, local storage persistence, and productivity-focused design.</p>
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>LocalStorage</span>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>Email</span>
+                        <a href="mailto:b.chapagain.5860@westcliff.edu">b.chapagain.5860@westcliff.edu</a>
+                    </div>
+                    <div class="contact-item">
+                        <span>GitHub</span>
+                        <a href="https://github.com/Bishesh001" target="_blank">github: Bishesh_Chapagain</a>
+                    </div>
+                    <div class="contact-item">
+                        <span>LinkedIn</span>
+                        <a href="https://www.linkedin.com/in/bishesh-chapagain-/" target="_blank">linkedin: Bishesh_Chapagain</a>
+                    </div>
+                    <div class="contact-item">
+                        <span>Instagram</span>
+                        <a href="https://www.instagram.com/bishes_chapagain_/" target="_blank">instagram: Bishes_Chapagain</a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
